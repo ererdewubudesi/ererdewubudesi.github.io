@@ -30,30 +30,18 @@ announcements:
 
 <!-- Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically. -->
 
-I am a third-year Master’s student majoring in Computational Linguistics at [Beijing Normal University](https://english.bnu.edu.cn/), under the supervision of [Renfen Hu](http://irishu.cn/). Prior to this, I obtained my bachelor’s degree in Chinese Language and Literature from [Soochow University](https://eng.suda.edu.cn/) in 2023, supervised by [Liulin Zhang](https://www.liulinzhang.com/). Also, I completed a Micro-credential in Intelligent Computing and Frontier Applications at [Soochow University](https://eng.suda.edu.cn/) in 2023.
+I currently evaluate large language models (LLMs) at Xiaohongshu.
 
-My main research interests lie at **the intersection of Natural Language Processing (NLP), linguistics, and cognitive science**. I am deeply curious about meaning in both machines and humans.
+I earned my master’s degree in Computational Linguistics at [Beijing Normal University](https://english.bnu.edu.cn/), under the supervision of [Renfen Hu](http://irishu.cn/). Prior to this, I obtained my bachelor’s degree in Chinese Language and Literature from [Soochow University](https://eng.suda.edu.cn/) in 2023, supervised by [Liulin Zhang](https://www.liulinzhang.com/). Also, I completed a Micro-credential in Intelligent Computing and Frontier Applications at [Soochow University](https://eng.suda.edu.cn/) in 2023.
 
-<!-- My main research interests lie at **the intersection of Natural Language Processing (NLP), linguistics, and cognitive science**.  I am deeply curious about meaning in both machines and humans, with a particular emphasis on **how non-textual information interacts with language to contribute to meaning**.   -->
+My research interests lie at the intersection of **computation, language, cognition, and culture**.
 
-I am working on and interested in questions such as the following:
+**Linguistics and Cognitive Science → LLM:** I am interested in evaluating and analyzing AI systems using cognitive theories and findings on perception, embodiment, and social interaction, as well as linguistic theories of semantics and pragmatics. [[EMNLP Findings 2025](https://arxiv.org/abs/2510.16924)]
 
-**Linguistics and Cognitive Science → NLP**
-- How to evaluate and analyze AI systems by leveraging cognitive theories and findings concerning perception, embodiment, and social interaction and linguistics throies concerning semantics and pragmantic [[EMNLP findings 2025](https://arxiv.org/abs/2510.16924)]
-- How AI systems can achieve better language understanding through grounding  
-- How to design more efficient AI systems with greater cognitive plausibility
-<!-- - How to design more efficient AI systems with greater cognitive plausibility by leveraging multimodal data and multimodal training approaches -->
+**NLP → Language and Cultural Studies:** I am interested in developing tools to quantify linguistic features and using NLP methods to study culture.
 
+I am also interested in **AI + Handcrafts**. I maintain [Awesome Craft AI](https://github.com/ererdewubudesi/awesome-craft-ai), a collection of research papers on this topic.
 
-**NLP → Linguistics and Cognitive Science**  
-- What AI systems can reveal about language acquisition and processing
-- What AI systems can tell us about human conceptual representation and knowledge organization
+I previously interned as an NLP Algorithm Engineer for AI Safety at [Tencent](https://www.tencent.com/en-us/), a Linguistic Specialist at [ByteDance](https://www.bytedance.com/en/products), and an AI Strategy Product Manager (TTS) at [Xiaomi](https://ir.mi.com/corporate-information/company-profile).
 
-I have also worked on **NLP for language and cultural studies**, and I am broadly interested in:
-- Developing useful tools to quantify linguistic features  
-- Applying NLP methods to support cultural studies
-
-
-I have completed three **language-related** internships, including NLP Algorithm Engineer for AI Safety at [Tencent](https://www.tencent.com/en-us/), Linguistic Specialist at [ByteDance](https://www.bytedance.com/en/products), and AI Strategy Product Manager (TTS) at [Xiaomi](https://ir.mi.com/corporate-information/company-profile).
-
-Outside of academics, I enjoy practicing karate and taking walks in nature. Recently I have become interested in knitting.
+Outside of academics, I enjoy crafts such as crochet, knitting, and sewing, as well as practicing karate and taking walks in nature.
